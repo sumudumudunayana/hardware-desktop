@@ -14,7 +14,6 @@ function createWindow() {
     },
   });
 
-  // Open DevTools for debugging
   win.webContents.openDevTools();
 
   const reactPath = path.join(__dirname, "../hardware-frontend/dist/index.html");
